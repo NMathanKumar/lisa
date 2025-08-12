@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "165330264713",
+    "firebase_url": "https://thozhantechnician-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "thozhantechnician",
+    "storage_bucket": "thozhantechnician.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:165330264713:android:7fb9f53d6fbcd95118dc58",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD_abSCk1u6RBEJiHK0cbdJw4LhoOYQOKA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:165330264713:android:7fcab510aa09530918dc58",
+        "android_client_info": {
+          "package_name": "com.example.new_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD_abSCk1u6RBEJiHK0cbdJw4LhoOYQOKA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

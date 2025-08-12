@@ -1,0 +1,312 @@
+{
+  "instant": [
+    {
+      "id": "WlCAz2u1cPPgABzKhBkx",
+      "path": "shared_resources/alloted_technician/G8yeH1Uc57c0jjZtwCWnF4GYk472/appointment/instant/WlCAz2u1cPPgABzKhBkx",
+      "data": {
+        "id": "WZ6HUDKI",
+        "customerId": "VRV14nQSUuhxd36zqmZxKF6o22k1",
+        "customerName": "John D.Clover",
+        "service": "Electrical",
+        "appointmentType": "instant",
+        "scheduledTime": "2025-08-08T04:59:49.764Z",
+        "status": "booked",
+        "serviceFee": 599.5,
+        "partsCost": 0,
+        "distanceFee": 126,
+        "total": 599.5,
+        "services": [
+          {
+            "description": "Professional ceiling fan installation with wiring and safety checks.",
+            "name": "Ceiling Fan Installation",
+            "quantity": 1,
+            "pricePerUnit": 599.5,
+            "totalPrice": 599.5,
+            "category": "Electrical",
+            "id": 103
+          }
+        ],
+        "technicianId": "G8yeH1Uc57c0jjZtwCWnF4GYk472",
+        "category": "Electrical",
+        "location": "156/52 kuthambakkam, chembarambakkam, poonamalle, Chennai, 600064",
+        "latitude": 13.03925,
+        "longitude": 80.0430028,
+        "problemDescription": "",
+        "uploadedImages": [],
+        "customerNumber": "4565464632",
+        "dateTime": {
+          "_seconds": 1754629190,
+          "_nanoseconds": 907000000
+        },
+        "createdAt": {
+          "_seconds": 1754629190,
+          "_nanoseconds": 907000000
+        },
+        "technician": "testz6y"
+      },
+      "createTime": "2025-08-08T04:59:50.951Z",
+      "updateTime": "2025-08-08T06:05:11.504Z"
+    },
+    {
+      "id": "5aaGNNOUxQihq1kCyVsh",
+      "path": "shared_resources/alloted_technician/ZZGli0qAetVKW7FHJhZNNwHkPX22/appointment/instant/5aaGNNOUxQihq1kCyVsh",
+      "data": {
+        "id": "WINYH4PX",
+        "customerId": "VRV14nQSUuhxd36zqmZxKF6o22k1",
+        "customerName": "John D.Clover",
+        "service": "Electrical",
+        "appointmentType": "instant",
+        "scheduledTime": "2025-08-08T06:07:34.907Z",
+        "status": "booked",
+        "serviceFee": 199.5,
+        "partsCost": 0,
+        "distanceFee": 0,
+        "total": 199.5,
+        "services": [
+          {
+            "quantity": 1,
+            "totalPrice": 199.5,
+            "category": "Electrical",
+            "name": "Electrical Safety Inspection",
+            "id": 107,
+            "description": "Comprehensive electrical safety audit and compliance check.",
+            "pricePerUnit": 199.5
+          }
+        ],
+        "technicianId": "ZZGli0qAetVKW7FHJhZNNwHkPX22",
+        "category": "Electrical",
+        "location": "156/52 kuthambakkam, chembarambakkam, poonamalle, Chennai, 600064",
+        "latitude": 13.03925,
+        "longitude": 80.0430028,
+        "problemDescription": "",
+        "uploadedImages": [],
+        "customerNumber": "4565464632",
+        "dateTime": {
+          "_seconds": 1754633256,
+          "_nanoseconds": 214000000
+        },
+        "createdAt": {
+          "_seconds": 1754633256,
+          "_nanoseconds": 214000000
+        },
+        "technician": "test10"
+      },
+      "createTime": "2025-08-08T06:07:36.246Z",
+      "updateTime": "2025-08-08T06:09:44.207Z"
+    }
+  ],
+  "slot": [
+    {
+      "id": "slot",
+      "path": "customer_appointments/VRV14nQSUuhxd36zqmZxKF6o22k1/slot/slot",
+      "data": {
+        "eRyib4sK6BaPOsCQgheB.destinationStatus": "reached",
+        "eRyib4sK6BaPOsCQgheB.reachedAt": "2025-08-09T18:18:51.867836",
+        "eRyib4sK6BaPOsCQgheB.jobStatus": "Technician Reached",
+        "eRyib4sK6BaPOsCQgheB.updatedAt": "2025-08-09T18:18:51.872735",
+        "eRyib4sK6BaPOsCQgheB": {
+          "serviceFee": 599.5,
+          "hasAdditionalWork": true,
+          "partsCost": 0,
+          "technicianId": "ZZGli0qAetVKW7FHJhZNNwHkPX22",
+          "baseTotal": 599.5,
+          "finalTotal": 2099.5,
+          "reachedAt": "2025-08-09T20:47:03.841684",
+          "destinationStatus": "reached",
+          "jobStatus": "Completed",
+          "completedAt": "2025-08-09T20:49:41.081073",
+          "additionalWork": {
+            "amount": 1500,
+            "images": [],
+            "inspectionRequired": false,
+            "description": "DJ un cn hm",
+            "videos": [],
+            "submittedAt": "2025-08-09T20:49:41.081557"
+          },
+          "updatedAt": "2025-08-09T20:49:41.081786"
+        },
+        "eRyib4sK6BaPOsCQgheB.More_work_done": {
+          "images": [],
+          "additionalAmount": 1500,
+          "inspectionRequired": false,
+          "videos": [],
+          "technicianId": "ZZGli0qAetVKW7FHJhZNNwHkPX22",
+          "description": "DJ un cn hm",
+          "submittedAt": "2025-08-09T20:49:42.377416",
+          "updatedAt": "2025-08-09T20:49:42.378387"
+        }
+      },
+      "createTime": "2025-08-09T12:48:52.704Z",
+      "updateTime": "2025-08-09T15:19:42.837Z"
+    },
+    {
+      "id": "qHTp728hNhRSfnuUN1me",
+      "path": "shared_resources/alloted_technician/ZZGli0qAetVKW7FHJhZNNwHkPX22/appointment/slot/qHTp728hNhRSfnuUN1me",
+      "data": {
+        "id": "OGKR96Y3",
+        "customerId": "VRV14nQSUuhxd36zqmZxKF6o22k1",
+        "customerName": "John D.Clover",
+        "service": "HVAC",
+        "appointmentType": "slot",
+        "slotTime": "2025-08-08T06:30:00.000Z",
+        "scheduledTime": "2025-08-08T06:30:00.000Z",
+        "status": "booked",
+        "serviceFee": 3499.99,
+        "partsCost": 0,
+        "distanceFee": 0,
+        "total": 3499.99,
+        "services": [
+          {
+            "category": "HVAC",
+            "pricePerUnit": 3499.99,
+            "id": 301,
+            "totalPrice": 3499.99,
+            "description": "Complete AC installation with copper piping, electrical work, and testing.",
+            "name": "AC Installation (1.5 Ton)",
+            "quantity": 1
+          }
+        ],
+        "technicianId": "ZZGli0qAetVKW7FHJhZNNwHkPX22",
+        "technician": "test10",
+        "category": "HVAC",
+        "location": "156/52 kuthambakkam, chembarambakkam, poonamalle, Chennai, 600064",
+        "latitude": 13.03925,
+        "longitude": 80.0430028,
+        "problemDescription": "",
+        "uploadedImages": [],
+        "customerNumber": "4565464632",
+        "createdAt": {
+          "_seconds": 1754632512,
+          "_nanoseconds": 915000000
+        }
+      },
+      "createTime": "2025-08-08T05:55:12.954Z",
+      "updateTime": "2025-08-08T05:55:12.954Z"
+    }
+  ],
+  "in_progress": [
+    {
+      "id": "W8VeakCttlGEfgGxOSpy",
+      "path": "shared_resources/alloted_technician/G8yeH1Uc57c0jjZtwCWnF4GYk472/appointment/in_progress/W8VeakCttlGEfgGxOSpy",
+      "data": {
+        "dateTime": {
+          "_seconds": 1754557769,
+          "_nanoseconds": 305000000
+        },
+        "latitude": 13.03925,
+        "type": "instant",
+        "createdAt": {
+          "_seconds": 1754557769,
+          "_nanoseconds": 305000000
+        },
+        "total": 3348.85,
+        "customerId": "VRV14nQSUuhxd36zqmZxKF6o22k1",
+        "id": "QIHZMMFB",
+        "technicianId": "G8yeH1Uc57c0jjZtwCWnF4GYk472",
+        "distanceFee": 126,
+        "longitude": 80.0430028,
+        "acceptedAt": "2025-08-07T14:43:44.200439",
+        "serviceFee": 3348.85,
+        "appointmentType": "instant",
+        "partsCost": 0,
+        "scheduledTime": "2025-08-07T09:09:29.477Z",
+        "uploadedImages": [
+          {
+            "size": 225472,
+            "name": "AIshanks.jpg",
+            "id": 1754557740241.771,
+            "type": "image/jpeg",
+            "url": "blob:http://localhost:5173/0427897d-797f-4946-b184-30f6744e38c2"
+          }
+        ],
+        "problemDescription": "My Life is full of problems ",
+        "technician": "Unknown Technician",
+        "services": [
+          {
+            "quantity": 1,
+            "totalPrice": 1899.75,
+            "name": "Burglar Alarm System",
+            "description": "Complete burglar alarm installation with sensors and control panel.",
+            "id": 402,
+            "category": "Security",
+            "pricePerUnit": 1899.75
+          },
+          {
+            "quantity": 1,
+            "totalPrice": 899.75,
+            "name": "AC Service & Maintenance",
+            "description": "Complete AC cleaning, filter replacement, and performance check.",
+            "id": 302,
+            "category": "HVAC",
+            "pricePerUnit": 899.75
+          },
+          {
+            "quantity": 1,
+            "totalPrice": 549.35,
+            "name": "Induction Stove Repair",
+            "description": "Heating issues or control board repair.",
+            "id": 210,
+            "category": "Appliance",
+            "pricePerUnit": 549.35
+          }
+        ],
+        "customerNumber": "4565464632",
+        "customerName": "John D.Clover",
+        "service": "Security",
+        "location": "156/52 kuthambakkam, chembarambakkam, poonamalle, Chennai, 600064",
+        "category": "Security",
+        "status": "reached",
+        "updatedAt": "2025-08-08T14:47:48.190401"
+      },
+      "createTime": "2025-08-07T09:13:44.559Z",
+      "updateTime": "2025-08-08T09:17:48.101Z"
+    },
+    {
+      "id": "eRyib4sK6BaPOsCQgheB",
+      "path": "shared_resources/alloted_technician/ZZGli0qAetVKW7FHJhZNNwHkPX22/appointment/in_progress/eRyib4sK6BaPOsCQgheB",
+      "data": {
+        "latitude": 13.03925,
+        "type": "slot",
+        "createdAt": {
+          "_seconds": 1754633355,
+          "_nanoseconds": 255000000
+        },
+        "total": 599.5,
+        "slotTime": "2025-08-08T07:30:00.000Z",
+        "customerId": "VRV14nQSUuhxd36zqmZxKF6o22k1",
+        "id": "VEYKB4IO",
+        "technicianId": "ZZGli0qAetVKW7FHJhZNNwHkPX22",
+        "distanceFee": 0,
+        "longitude": 80.0430028,
+        "acceptedAt": "2025-08-08T14:48:15.293467",
+        "serviceFee": 599.5,
+        "appointmentType": "slot",
+        "partsCost": 0,
+        "scheduledTime": "2025-08-08T07:30:00.000Z",
+        "uploadedImages": [],
+        "problemDescription": "",
+        "technician": "test10",
+        "services": [
+          {
+            "quantity": 1,
+            "totalPrice": 599.5,
+            "name": "Ceiling Fan Installation",
+            "description": "Professional ceiling fan installation with wiring and safety checks.",
+            "id": 103,
+            "category": "Electrical",
+            "pricePerUnit": 599.5
+          }
+        ],
+        "customerNumber": "4565464632",
+        "customerName": "John D.Clover",
+        "service": "Electrical",
+        "location": "156/52 kuthambakkam, chembarambakkam, poonamalle, Chennai, 600064",
+        "category": "Electrical",
+        "status": "completed",
+        "updatedAt": "2025-08-09T20:49:43.174946"
+      },
+      "createTime": "2025-08-08T09:18:15.592Z",
+      "updateTime": "2025-08-09T15:19:43.636Z"
+    }
+  ]
+}

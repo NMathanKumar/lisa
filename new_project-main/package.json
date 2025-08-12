@@ -1,0 +1,25 @@
+{
+  "name": "firestore-export-tool",
+  "version": "1.0.0",
+  "description": "Tool to export Firestore data in various formats",
+  "main": "scripts/export_firestore.js",
+  "scripts": {
+    "export:all": "node scripts/export_firestore.js all",
+    "export:csv": "node scripts/export_firestore.js csv",
+    "export:json": "node scripts/export_firestore.js json",
+    "setup": "npm install"
+  },
+  "dependencies": {
+    "firebase": "^12.1.0",
+    "firebase-admin": "^11.11.0"
+  },
+  "keywords": [
+    "firebase",
+    "firestore",
+    "export",
+    "data",
+    "backup"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}

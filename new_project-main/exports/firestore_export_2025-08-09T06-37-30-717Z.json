@@ -1,0 +1,117 @@
+{
+  "customers": [
+    {
+      "id": "VRV14nQSUuhxd36zqmZxKF6o22k1",
+      "data": {
+        "createdAt": {
+          "_seconds": 1754557609,
+          "_nanoseconds": 307000000
+        },
+        "profile": {
+          "email": "john@gmail.com",
+          "address": {
+            "area": "chembarambakkam",
+            "pincode": "600064",
+            "city": "poonamalle",
+            "doorNumber": "156/52",
+            "street": "kuthambakkam",
+            "latitude": 13.03925,
+            "state": "Chennai",
+            "longitude": 80.0430028
+          },
+          "phone": "4565464632",
+          "customerName": "John D.Clover"
+        },
+        "updatedAt": {
+          "_seconds": 1754557609,
+          "_nanoseconds": 307000000
+        }
+      },
+      "createTime": "2025-08-07T09:05:53.541Z",
+      "updateTime": "2025-08-07T09:06:49.349Z"
+    }
+  ],
+  "fcm_tokens": [
+    {
+      "id": "default",
+      "data": {
+        "token": "d__gyiCxS9OkLPkn6FrOAh:APA91bEUmV3LFd696u7tIk4edAvkwStLPaOh2b1En1F-A8E9Jym2IaswjIjB1aEMRd8tVZphMFtpwdj4dIrVrCXiWKXr264AbNS16FeJ1ScJ8OnSStJivsk",
+        "updatedAt": {
+          "_seconds": 1754667624,
+          "_nanoseconds": 543000000
+        }
+      },
+      "createTime": "2025-08-08T15:29:56.188Z",
+      "updateTime": "2025-08-08T15:40:24.579Z"
+    }
+  ],
+  "shared_resources": [],
+  "technicians": [
+    {
+      "id": "G8yeH1Uc57c0jjZtwCWnF4GYk472",
+      "data": {},
+      "createTime": "2025-08-07T09:06:11.432Z",
+      "updateTime": "2025-08-07T09:06:11.432Z"
+    },
+    {
+      "id": "IZRiSHIOSXeYt3kdbQRJqGAhNf52",
+      "data": {},
+      "createTime": "2025-08-08T08:39:10.402Z",
+      "updateTime": "2025-08-08T08:39:10.402Z"
+    },
+    {
+      "id": "MRgQDvenAUYZYRKgpwhXFerwvG63",
+      "data": {},
+      "createTime": "2025-08-08T08:34:24.262Z",
+      "updateTime": "2025-08-08T08:34:24.262Z"
+    },
+    {
+      "id": "O6hNp194vPSYshDXcCdw4wh2bSj1",
+      "data": {},
+      "createTime": "2025-08-08T08:34:24.262Z",
+      "updateTime": "2025-08-08T08:34:24.262Z"
+    },
+    {
+      "id": "R8R90r9knhhODVK9PlFzUoq7pqT2",
+      "data": {},
+      "createTime": "2025-08-08T08:34:24.262Z",
+      "updateTime": "2025-08-08T08:34:24.262Z"
+    },
+    {
+      "id": "YVaYc8u0q2Oqtt1CsrACFOt5EWD3",
+      "data": {},
+      "createTime": "2025-08-08T08:34:24.262Z",
+      "updateTime": "2025-08-08T08:34:24.262Z"
+    },
+    {
+      "id": "ZZGli0qAetVKW7FHJhZNNwHkPX22",
+      "data": {},
+      "createTime": "2025-08-07T09:06:11.432Z",
+      "updateTime": "2025-08-07T09:06:11.432Z"
+    },
+    {
+      "id": "acbNm8AoZKSTZ6bOVFrGbQgfmXI3",
+      "data": {},
+      "createTime": "2025-08-08T08:34:24.262Z",
+      "updateTime": "2025-08-08T08:34:24.262Z"
+    },
+    {
+      "id": "fQO8pc2j14XWxQINmF48erJiygt2",
+      "data": {},
+      "createTime": "2025-08-08T08:34:24.262Z",
+      "updateTime": "2025-08-08T08:34:24.262Z"
+    },
+    {
+      "id": "hvyAMzaOGCel2qNFHqOlZA4IFDF2",
+      "data": {},
+      "createTime": "2025-08-08T08:34:24.262Z",
+      "updateTime": "2025-08-08T08:34:24.262Z"
+    },
+    {
+      "id": "sbQYCgRTjafLsNt8yK5dCEWWIAo2",
+      "data": {},
+      "createTime": "2025-08-08T08:34:24.262Z",
+      "updateTime": "2025-08-08T08:34:24.262Z"
+    }
+  ]
+}

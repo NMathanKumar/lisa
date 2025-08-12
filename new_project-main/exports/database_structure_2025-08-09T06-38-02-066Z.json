@@ -1,0 +1,143 @@
+{
+  "customers": {
+    "documentCount": 1,
+    "documents": [
+      {
+        "id": "VRV14nQSUuhxd36zqmZxKF6o22k1",
+        "fields": [
+          "createdAt._seconds",
+          "createdAt._nanoseconds",
+          "profile.email",
+          "profile.address.area",
+          "profile.address.pincode",
+          "profile.address.city",
+          "profile.address.doorNumber",
+          "profile.address.street",
+          "profile.address.latitude",
+          "profile.address.state",
+          "profile.address.longitude",
+          "profile.phone",
+          "profile.customerName",
+          "updatedAt._seconds",
+          "updatedAt._nanoseconds"
+        ],
+        "fieldCount": 15,
+        "hasData": true
+      }
+    ],
+    "allFields": [
+      "createdAt._seconds",
+      "createdAt._nanoseconds",
+      "profile.email",
+      "profile.address.area",
+      "profile.address.pincode",
+      "profile.address.city",
+      "profile.address.doorNumber",
+      "profile.address.street",
+      "profile.address.latitude",
+      "profile.address.state",
+      "profile.address.longitude",
+      "profile.phone",
+      "profile.customerName",
+      "updatedAt._seconds",
+      "updatedAt._nanoseconds"
+    ]
+  },
+  "fcm_tokens": {
+    "documentCount": 1,
+    "documents": [
+      {
+        "id": "default",
+        "fields": [
+          "token",
+          "updatedAt._seconds",
+          "updatedAt._nanoseconds"
+        ],
+        "fieldCount": 3,
+        "hasData": true
+      }
+    ],
+    "allFields": [
+      "token",
+      "updatedAt._seconds",
+      "updatedAt._nanoseconds"
+    ]
+  },
+  "shared_resources": {
+    "documentCount": 0,
+    "documents": [],
+    "allFields": []
+  },
+  "technicians": {
+    "documentCount": 11,
+    "documents": [
+      {
+        "id": "G8yeH1Uc57c0jjZtwCWnF4GYk472",
+        "fields": [],
+        "fieldCount": 0,
+        "hasData": false
+      },
+      {
+        "id": "IZRiSHIOSXeYt3kdbQRJqGAhNf52",
+        "fields": [],
+        "fieldCount": 0,
+        "hasData": false
+      },
+      {
+        "id": "MRgQDvenAUYZYRKgpwhXFerwvG63",
+        "fields": [],
+        "fieldCount": 0,
+        "hasData": false
+      },
+      {
+        "id": "O6hNp194vPSYshDXcCdw4wh2bSj1",
+        "fields": [],
+        "fieldCount": 0,
+        "hasData": false
+      },
+      {
+        "id": "R8R90r9knhhODVK9PlFzUoq7pqT2",
+        "fields": [],
+        "fieldCount": 0,
+        "hasData": false
+      },
+      {
+        "id": "YVaYc8u0q2Oqtt1CsrACFOt5EWD3",
+        "fields": [],
+        "fieldCount": 0,
+        "hasData": false
+      },
+      {
+        "id": "ZZGli0qAetVKW7FHJhZNNwHkPX22",
+        "fields": [],
+        "fieldCount": 0,
+        "hasData": false
+      },
+      {
+        "id": "acbNm8AoZKSTZ6bOVFrGbQgfmXI3",
+        "fields": [],
+        "fieldCount": 0,
+        "hasData": false
+      },
+      {
+        "id": "fQO8pc2j14XWxQINmF48erJiygt2",
+        "fields": [],
+        "fieldCount": 0,
+        "hasData": false
+      },
+      {
+        "id": "hvyAMzaOGCel2qNFHqOlZA4IFDF2",
+        "fields": [],
+        "fieldCount": 0,
+        "hasData": false
+      },
+      {
+        "id": "sbQYCgRTjafLsNt8yK5dCEWWIAo2",
+        "fields": [],
+        "fieldCount": 0,
+        "hasData": false
+      }
+    ],
+    "allFields": []
+  }
+}
